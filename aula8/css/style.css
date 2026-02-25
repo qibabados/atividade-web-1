@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+h1 {
+    font-family:"Playfair Display";
+    text-align: center;
+    background-color: rgba(137, 43, 226, 0.507);
+}
+
+label{
+    font-family: "Oswald";
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+label::after{
+    content: "💜";
+    font-size: 12pt;
+}
+
+label::before{
+    content: "¨";
+    font-size: 12pt;
+}
+
+main{
+    width: 50%;
+    background-color: rgba(183, 0, 255, 0.616);
+    padding: 5px 20px 30px 20px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 8px 2px 15px;
+    border-radius: 5px;
+}
+
+small{
+    display: block;
+    color: blueviolet;
+}
+
+button{
+    padding: 5px 15px;
+    cursor: pointer;
+    font-size: 10pt;
+}
+
+ul{
+    font-family: "Oswald";
+}
+
+input, select{
+    font-size: 10pt;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+#box-btn{
+    display:flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+@media (max-width: 600px ){
+    main {
+        width: 90%;
+        box-shadow: none;
+    }
+
+    body {
+        background-color: rgba(183, 0, 255, 0.39);
+    }
+
+}
